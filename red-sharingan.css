@@ -1,0 +1,48 @@
+:root {
+  --main-red: #ff1a1a;
+  --glow-red: #ff1a1a88;
+  --bg-dark: #0b0000;
+}
+
+.container-1NXEtd {
+  background-color: var(--bg-dark) !important;
+  box-shadow: 0 0 12px var(--glow-red);
+}
+
+.channel-1Shao0:hover {
+  background: var(--glow-red) !important;
+  border-radius: 6px;
+  transition: 0.2s ease;
+}
+
+.modeSelected-3DmyhH {
+  background: var(--main-red) !important;
+  color: white !important;
+  border-radius: 6px;
+  box-shadow: 0 0 10px var(--main-red);
+}
+
+.message-2CShn3:hover {
+  background-color: #1f0000 !important;
+  border-radius: 8px;
+}
+
+.button-38aScr {
+  background: var(--main-red) !important;
+  box-shadow: 0 0 10px var(--glow-red);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--main-red);
+  border-radius: 8px;
+}
+
+.username-h_Y3Us {
+  color: var(--main-red) !important;
+  text-shadow: 0 0 6px var(--main-red);
+}
